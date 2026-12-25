@@ -1,0 +1,28 @@
+name: Publish release asset
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: GitHub-Release veröffentlichen
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          VERSION="${GITHUB_REF_NAME#v}"
+          ASSET="upload/com.alexarest.webos_${VERSION}_all.ipk"
+          test -f "$ASSET"
+          gh release create "$GITHUB_REF_NAME" "$ASSET" \
+            --title "AmbiSetup ${VERSION}" \
+            --notes "AmbiSetup ${VERSION} – Update über den Homebrew Channel."
