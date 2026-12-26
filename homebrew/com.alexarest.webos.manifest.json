@@ -1,15 +1,15 @@
 {
   "id": "com.alexarest.webos",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "type": "web",
   "title": "AmbiSetup",
-  "appDescription": "Sendet konfigurierbare REST-Befehle (GET/POST/PUT/PATCH/DELETE/HEAD/OPTIONS, optional mit Headern und Body) per Alexa-Taste, LG Channel oder Disney Plus (je Button eigene Rotation) über curl und zeigt den Namen als Toast. Einrichtung per QR-Code am Smartphone. Benötigt Root und den Homebrew Channel.",
+  "appDescription": "Sendet konfigurierbare REST-Befehle (GET/POST/PUT/PATCH/DELETE/HEAD/OPTIONS, optional mit Headern und Body) per Alexa-Taste, LG Channel, Disney Plus oder Netflix (je Button eigene Rotation) über curl und zeigt den Namen als Toast. Einrichtung per QR-Code am Smartphone. Benötigt Root und den Homebrew Channel.",
   "iconUri": "https://raw.githubusercontent.com/MrT90/AmbiSetup-Release/main/assets/icon-512.png",
   "sourceUrl": "https://github.com/MrT90/AmbiSetup-Release",
   "rootRequired": true,
-  "ipkUrl": "https://github.com/MrT90/AmbiSetup-Release/releases/download/v0.11.0/com.alexarest.webos_0.11.0_all.ipk",
+  "ipkUrl": "https://github.com/MrT90/AmbiSetup-Release/releases/download/v0.12.0/com.alexarest.webos_0.12.0_all.ipk",
   "ipkHash": {
-    "sha256": "4bba28377ba1332f600733753cce1aa635af15f1f4d5b90a5594aa747f6568d8"
+    "sha256": "5996a79c721ce9434398bc408dcb2e9961e71efd73973157d9d23e6e950fa6a4"
   },
-  "ipkSize": 382402
+  "ipkSize": 382836
 }
